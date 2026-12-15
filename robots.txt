@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+# ---- AI 검색·답변 엔진 (ChatGPT Search, Perplexity 등) ----
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -10,16 +11,39 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Claude-User
 Allow: /
 
-User-agent: PerplexityBot
+User-agent: Google-Extended
 Allow: /
 
-User-agent: Google-Extended
+# ---- 일반 검색 엔진 ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# ---- 국내 검색 엔진 ----
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
 Allow: /
 
 Sitemap: https://ilwooshop.github.io/sitemap.xml
