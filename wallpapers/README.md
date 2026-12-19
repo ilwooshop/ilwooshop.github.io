@@ -32,7 +32,7 @@ const PURCHASE_URL = ""; // 스마트스토어·Gumroad 링크를 여기에 넣�
 - 유료 10종의 웹 이미지(`img/*.jpg`)는 **645×1398 저해상도 + 대각선 AURA PREVIEW 워터마크** 미리보기입니다(원본 보호). 워터마크 없는 원본은 구매자용 ZIP으로만 전달합니다.
 - 결제 링크(`PURCHASE_URL`)는 네이버 스마트스토어 상품 `https://brand.naver.com/ilwoo/products/13962500435` (3,900원)로 연결됨.
 - 구매자용 원본 ZIP: `pack/AURA_모던풍수_아이폰배경화면_12종.zip` → 배포 `wallpapers/dl/19f416c707c4497cbb9f224f/` (추측 불가 경로, 상품 상세에 링크 미노출 · 구매 후 톡톡으로 전달).
-- 스마트스토어 등록용 이미지/상세 HTML: `smartstore/` (rep_1000.jpg, add_1~4, d01~d04, detail.html).
+- 스마트스토어 등록용 이미지/상세 HTML: `smartstore/` (rep_1000.jpg, add_1~4, d01_hero, d02_lineup_1~2, d03_lockscreen, d04_howto, detail.html). 2026-12-19 모바일 가독성 v2(폭 860·큰 글씨·2열 라인업)로 교체.
 
 ## 수정 후 배포
 
