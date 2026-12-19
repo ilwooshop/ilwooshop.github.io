@@ -1,10 +1,10 @@
 /* AURA 월페이퍼 — simple offline-first service worker */
-const CACHE = "aura-wallpapers-v6";
+const CACHE = "aura-wallpapers-v7";
 const ASSETS = [
   "./",
   "index.html",
   "styles.css?v=3",
-  "app.js?v=5",
+  "app.js?v=6",
   "manifest.json",
   "icons/icon-192.png",
   "icons/icon-512.png",

@@ -5,7 +5,7 @@
        Gumroad      : "https://xxxx.gumroad.com/l/aura-fengshui"
    비워 두면 "결제 오픈 준비 중" 안내창이 뜹니다.
    ============================================================ */
-const PURCHASE_URL = "";
+const PURCHASE_URL = "https://brand.naver.com/ilwoo/products/13962500435";
 
 const CONTACT_HANDLE = "@ilwooshop";
 const CONTACT_URL = "https://www.instagram.com/ilwooshop";
