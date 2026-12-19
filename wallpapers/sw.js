@@ -1,5 +1,5 @@
 /* AURA 월페이퍼 — simple offline-first service worker */
-const CACHE = "aura-wallpapers-v1";
+const CACHE = "aura-wallpapers-v2";
 const ASSETS = [
   "./",
   "index.html",
