@@ -50,6 +50,86 @@ const WALLPAPERS = [
     img: "img/titanium-gold-aura.jpg",
     thumb: "img/titanium-gold-aura-thumb.jpg",
     downloadName: "AURA_04_티타늄골드아우라.jpg"
+  },
+  {
+    id: "white-moon-jar",
+    name: "백자 달항아리 & 골드 라인",
+    meaning: "가정의 화합과 재물 저장 · 금선은 끊김 없는 금전운",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/white-moon-jar.jpg",
+    thumb: "img/white-moon-jar-thumb.jpg",
+    downloadName: "AURA_05_백자달항아리_금선.jpg"
+  },
+  {
+    id: "gold-bamboo-moonlight",
+    name: "황금 대나무 숲 달빛",
+    meaning: "죽보평안 · 쑥쑥 자라는 성장과 승진의 기운",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/gold-bamboo-moonlight.jpg",
+    thumb: "img/gold-bamboo-moonlight-thumb.jpg",
+    downloadName: "AURA_06_황금대나무숲_달빛.jpg"
+  },
+  {
+    id: "gold-lion-rock-sunrise",
+    name: "금빛 사자바위 해돋이",
+    meaning: "사자바위 · 용맹한 수호 기운과 새벽의 재물운 상승",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/gold-lion-rock-sunrise.jpg",
+    thumb: "img/gold-lion-rock-sunrise-thumb.jpg",
+    downloadName: "AURA_07_금빛사자바위_해돋이.jpg"
+  },
+  {
+    id: "midnight-black-tiger",
+    name: "심야 검은 호랑이 골드",
+    meaning: "흑호 · 액운을 막고 재물을 지켜 주는 수호신",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/midnight-black-tiger.jpg",
+    thumb: "img/midnight-black-tiger-thumb.jpg",
+    downloadName: "AURA_08_심야검은호랑이_골드.jpg"
+  },
+  {
+    id: "golden-pine-cranes",
+    name: "황금 소나무와 두 마리 학",
+    meaning: "송학도 · 장수와 명예, 두루 승진의 기운",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/golden-pine-cranes.jpg",
+    thumb: "img/golden-pine-cranes-thumb.jpg",
+    downloadName: "AURA_09_황금소나무_송학.jpg"
+  },
+  {
+    id: "emerald-jade-gold-vein",
+    name: "에메랄드 옥 & 금맥 마블",
+    meaning: "옥(玉)은 재물과 건강 · 금맥은 부의 흐름",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/emerald-jade-gold-vein.jpg",
+    thumb: "img/emerald-jade-gold-vein-thumb.jpg",
+    downloadName: "AURA_10_에메랄드옥_금맥.jpg"
+  },
+  {
+    id: "full-moon-gold-waves",
+    name: "보름달과 황금 물결",
+    meaning: "만월 · 소원성취와 물결처럼 흐르는 금빛 재물",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/full-moon-gold-waves.jpg",
+    thumb: "img/full-moon-gold-waves-thumb.jpg",
+    downloadName: "AURA_11_보름달_황금물결.jpg"
+  },
+  {
+    id: "champagne-gold-mandala",
+    name: "샴페인 골드 만다라",
+    meaning: "만다라 · 마음을 모아 주는 균형과 풍요의 기운",
+    tag: "풀팩 수록",
+    free: false,
+    img: "img/champagne-gold-mandala.jpg",
+    thumb: "img/champagne-gold-mandala-thumb.jpg",
+    downloadName: "AURA_12_샴페인골드_만다라.jpg"
   }
 ];
 
@@ -94,7 +174,7 @@ function cardHTML(w) {
     </article>
     ${w.free
       ? `<a class="wp-dl" href="${w.img}" download="${w.downloadName}" data-dl="${w.id}">${ICON_DL} 무료 다운로드</a>`
-      : `<button class="wp-dl" type="button" data-buy="${w.id}">${ICON_LOCK} 풀팩 전용 · 미리보기</button>`}
+      : `<button class="wp-dl" type="button" data-buy="${w.id}">${ICON_LOCK} 풀팩 3,900원으로 받기</button>`}
   </div>`;
 }
 
@@ -105,9 +185,9 @@ function render() {
     `<div class="wp-locked wide">
        <span class="lock-ico">${ICON_LOCK}</span>
        <div>
-         <em>FULL PACK · +8</em>
-         <b>풀팩 전용 디자인 8종 추가</b>
-         <span>재물운·행운 테마의 프리미엄 배경화면이<br>풀팩 구매 시 모두 공개됩니다.</span>
+         <em>FULL PACK · 12 DESIGNS</em>
+         <b>총 12종 모두 미리보기 가능</b>
+         <span>유료 10종은 잠금화면 미리보기로 확인한 뒤<br>‘풀팩 3,900원으로 받기’로 구매하실 수 있습니다.</span>
        </div>
      </div>`;
 
@@ -123,7 +203,7 @@ function render() {
     });
   });
   document.querySelectorAll("[data-buy]").forEach(b => {
-    b.addEventListener("click", (e) => { e.stopPropagation(); openPreview(b.dataset.buy); });
+    b.addEventListener("click", (e) => { e.stopPropagation(); startPurchase(); });
   });
 }
 
@@ -212,8 +292,8 @@ function startPurchase() {
     return;
   }
   openNotice(
-    "재물운 풀팩 · 결제 오픈 준비 중",
-    "무료 2종을 포함한 총 12종 고화질 풀팩(3,900원)의\n결제 페이지를 준비하고 있습니다.\n\n곧 이 버튼으로 바로 구매하고 다운로드하실 수 있어요.\n빠른 안내가 필요하시면 " + CONTACT_HANDLE + " 로 문의해 주세요."
+    "재물운 풀팩 · 결제 페이지 준비 중",
+    "무료 2종을 포함한 총 12종 고화질 풀팩(3,900원)의\n결제 페이지를 준비하고 있습니다.\n\n곧 이 버튼으로 바로 구매하실 수 있어요.\n빠른 안내가 필요하시면 " + CONTACT_HANDLE + " 로 문의해 주세요."
   );
 }
 

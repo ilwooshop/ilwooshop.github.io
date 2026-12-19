@@ -1,10 +1,10 @@
 /* AURA 월페이퍼 — simple offline-first service worker */
-const CACHE = "aura-wallpapers-v5";
+const CACHE = "aura-wallpapers-v6";
 const ASSETS = [
   "./",
   "index.html",
   "styles.css?v=3",
-  "app.js?v=4",
+  "app.js?v=5",
   "manifest.json",
   "icons/icon-192.png",
   "icons/icon-512.png",
@@ -17,7 +17,23 @@ const ASSETS = [
   "img/midnight-koi-lotus.jpg",
   "img/midnight-koi-lotus-thumb.jpg",
   "img/titanium-gold-aura.jpg",
-  "img/titanium-gold-aura-thumb.jpg"
+  "img/titanium-gold-aura-thumb.jpg",
+  "img/white-moon-jar.jpg",
+  "img/white-moon-jar-thumb.jpg",
+  "img/gold-bamboo-moonlight.jpg",
+  "img/gold-bamboo-moonlight-thumb.jpg",
+  "img/gold-lion-rock-sunrise.jpg",
+  "img/gold-lion-rock-sunrise-thumb.jpg",
+  "img/midnight-black-tiger.jpg",
+  "img/midnight-black-tiger-thumb.jpg",
+  "img/golden-pine-cranes.jpg",
+  "img/golden-pine-cranes-thumb.jpg",
+  "img/emerald-jade-gold-vein.jpg",
+  "img/emerald-jade-gold-vein-thumb.jpg",
+  "img/full-moon-gold-waves.jpg",
+  "img/full-moon-gold-waves-thumb.jpg",
+  "img/champagne-gold-mandala.jpg",
+  "img/champagne-gold-mandala-thumb.jpg"
 ];
 
 self.addEventListener("install", (event) => {
