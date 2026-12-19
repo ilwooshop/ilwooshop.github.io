@@ -143,7 +143,7 @@ function openPreview(id) {
   if (w.free) {
     previewAction.textContent = "무료 다운로드 · 고화질 저장";
     previewAction.classList.remove("is-buy");
-    previewHint.textContent = "이미지를 누르면 잠금화면 시계가 켜지고 꺼집니다 · 길게 눌러 ‘사진에 저장’도 가능";
+    previewHint.textContent = "이미지를 누르면 시계 ON/OFF · 길게 누르면 ‘사진에 저장’";
   } else {
     previewAction.textContent = "풀팩 3,900원으로 받기 (총 12종)";
     previewAction.classList.add("is-buy");
