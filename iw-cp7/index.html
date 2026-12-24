@@ -40,7 +40,14 @@
     "@type": "Organization",
     "name": "주식회사 일우"
    },
-   "category": "휴대용 CD플레이어",
+   "category": [
+    "휴대용 CD플레이어",
+    {
+     "@type": "CategoryCode",
+     "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+     "codeValue": "226"
+    }
+   ],
    "description": "8,000mAh 충전식 배터리를 넣은 탁상·휴대용 CD플레이어. 양방향 블루투스 5.1(송신·수신), FM 라디오, USB·TF카드(최대 512GB), 백색소음 7종, 알람, 리모컨.",
    "url": "https://ilwooshop.github.io/iw-cp7/",
    "image": [
@@ -111,6 +118,41 @@
     "seller": {
      "@type": "Organization",
      "name": "주식회사 일우"
+    },
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "KRW"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": "KR"
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 1,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 1,
+       "maxValue": 3,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "KR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+     "merchantReturnDays": 7,
+     "returnMethod": "https://schema.org/ReturnByMail",
+     "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
     }
    }
   },

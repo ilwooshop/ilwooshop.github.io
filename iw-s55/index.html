@@ -40,7 +40,14 @@
     "@type": "Organization",
     "name": "주식회사 일우"
    },
-   "category": "충전식 손난로",
+   "category": [
+    "충전식 손난로",
+    {
+     "@type": "CategoryCode",
+     "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+     "codeValue": "3508"
+    }
+   ],
    "description": "5,000mAh 배터리에 맥세이프(MagSafe) 무선충전을 겸한 충전식 손난로. 아이폰·맥세이프 케이스에 붙여 충전하면서 손을 데울 수 있습니다.",
    "url": "https://ilwooshop.github.io/iw-s55/",
    "image": [
@@ -101,6 +108,41 @@
     "seller": {
      "@type": "Organization",
      "name": "주식회사 일우"
+    },
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "KRW"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": "KR"
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 1,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 1,
+       "maxValue": 3,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "KR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+     "merchantReturnDays": 7,
+     "returnMethod": "https://schema.org/ReturnByMail",
+     "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
     }
    }
   },

@@ -40,7 +40,14 @@
     "@type": "Organization",
     "name": "주식회사 일우"
    },
-   "category": "휴대용 CD플레이어",
+   "category": [
+    "휴대용 CD플레이어",
+    {
+     "@type": "CategoryCode",
+     "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+     "codeValue": "226"
+    }
+   ],
    "description": "원목 바디에 12W 스피커를 담은 충전식 CD플레이어. 양방향 블루투스 5.2 송신·수신, FM 라디오, USB 재생, AUX 입·출력과 광(SPDIF) 출력, 8,000mAh 배터리, 리모컨.",
    "url": "https://ilwooshop.github.io/iw-l24/",
    "image": [
@@ -131,6 +138,41 @@
     "seller": {
      "@type": "Organization",
      "name": "주식회사 일우"
+    },
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "KRW"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": "KR"
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 1,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 1,
+       "maxValue": 3,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "KR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+     "merchantReturnDays": 7,
+     "returnMethod": "https://schema.org/ReturnByMail",
+     "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
     }
    }
   },

@@ -40,7 +40,14 @@
     "@type": "Organization",
     "name": "주식회사 일우"
    },
-   "category": "충전식 손난로",
+   "category": [
+    "충전식 손난로",
+    {
+     "@type": "CategoryCode",
+     "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+     "codeValue": "3508"
+    }
+   ],
    "description": "일체형(분리형 아님) 10,000mAh 대용량 보조배터리와 손난로를 겸하는 충전식 손난로. 양면 2단계 발열(45/55℃), 5초 쾌속발열, C타입 USB 충전, 배터리 잔량 LED 표시. 단체 판촉·로고 인쇄 문의가 많은 모델.",
    "url": "https://ilwooshop.github.io/iw-h07/",
    "image": [
@@ -101,6 +108,41 @@
     "seller": {
      "@type": "Organization",
      "name": "주식회사 일우"
+    },
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "KRW"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": "KR"
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 1,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 1,
+       "maxValue": 3,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "KR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+     "merchantReturnDays": 7,
+     "returnMethod": "https://schema.org/ReturnByMail",
+     "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
     }
    }
   },

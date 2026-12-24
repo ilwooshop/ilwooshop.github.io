@@ -40,7 +40,14 @@
     "@type": "Organization",
     "name": "주식회사 일우"
    },
-   "category": "휴대용 CD플레이어",
+   "category": [
+    "휴대용 CD플레이어",
+    {
+     "@type": "CategoryCode",
+     "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+     "codeValue": "226"
+    }
+   ],
    "description": "CD가 돌아가는 모습이 그대로 보이는 투명 커버의 충전식 휴대용 CD플레이어. 내장 스피커 없음(3.5mm 이어폰·AUX 전용), 블루투스 미지원. 3.7V 1,000mAh 내장 배터리(USB-C 충전), A-B 구간 반복, 재생 속도 조절, EQ, HOLD, microSD 재생.",
    "url": "https://ilwooshop.github.io/iw-et07/",
    "image": [
@@ -111,6 +118,41 @@
     "seller": {
      "@type": "Organization",
      "name": "주식회사 일우"
+    },
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": "0",
+      "currency": "KRW"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": "KR"
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 1,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 1,
+       "maxValue": 3,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "KR",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+     "merchantReturnDays": 7,
+     "returnMethod": "https://schema.org/ReturnByMail",
+     "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
     }
    }
   },
